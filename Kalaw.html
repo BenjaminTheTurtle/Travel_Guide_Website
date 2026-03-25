@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Travel Guide Website </title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+      nav{
+        background: url("https://i.pinimg.com/1200x/c8/6a/b3/c86ab320eb7dd9bb4c052463d3642166.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+
+      #travel{
+        background: url("https://i.pinimg.com/736x/4d/99/63/4d996309561f99791b2a644f01cf97a9.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+
+      
+      .pagination a {
+        color: black;
+        float: left;
+        padding: 8px 16px;
+        text-decoration: none;
+        transition: background-color .3s;
+      }
+
+
+      .pagination a.active {
+        background-color: rgb(212, 160, 222);
+        color: white;
+      }
+
+
+      .pagination a:hover:not(.active) {background-color: #d295dc;}
+
+      .pagination a{
+        border: 1px solid rgb(172, 113, 179);
+        background-color: rgb(255, 251, 255);
+      }
+
+      .card{transition: transform 0.2s ease, background-color 0.2s ease;}
+
+      .card:hover{
+        transform: scale(1.05);
+      }
+
+      
+
+
+
+    </style>
+
+</head>
+<body style="background-color: rgb(246, 233, 246);">
+<nav id="navbar" class="navbar navbar-expand-lg" style="background-color: rgb(206, 130, 206);">
+    <div class="container">
+        <a class="navbar-brand" href="About_Us.html"> <img src="../Books/Image/Logo.png" alt="Logo-WE'ER" height="50px" width="110px"> </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span> </button>
+            
+    <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+                <a class="nav-link text-white" href="Travel-Website.html"> Home</a>
+            </li>
+            
+             <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle text-white" href="" role="button" data-bs-toggle="dropdown"> Places to Visit </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="Taunggyi.html"> Taunggyi </a></li>
+                    <li><a class="dropdown-item" href="Kalaw.html"> Kalaw </a></li>
+                    <li><a class="dropdown-item" href="Nyaungshwe.html"> Nyaungshwe </a></li>
+                    <li><a class="dropdown-item" href="Pindaya.html"> Pindaya </a></li>
+                </ul>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-white" href="Cuisines.html"> Cuisines </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link text-white" href="Culture.html"> Culture & Traditions  </a>
+            </li>
+        </ul>
+
+        <form class="d-flex me-3">
+            <input class="form-control me-2" type="search" placeholder="Type here to Search">
+                <button class="btn btn-outline-light" type="button"> Search</button>
+        </form>
+
+        <button type="button" class="btn btn-light ms-3" data-bs-toggle="modal" data-bs-target="#myModal"> Sign Up </button>
+        <button type="button" class="btn btn-light ms-3" data-bs-toggle="modal" data-bs-target="#myModal1"> Log in </button>
+        <img src="https://i.pinimg.com/736x/74/49/14/744914a8def5bbcfe53ab20caeb0ea74.jpg" class="rounded-circle ms-5" data-bs-toggle="modal" data-bs-target="#Account" height="50px" width="50px"> </a>
+    </div>
+</div>
+
+<div class="modal fade" id="myModal">
+        <div class="modal-dialog modal-md modal-dialogue-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title"> Sign Up </h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+ 
+            
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="username" class="form-label"> Username </label>
+                            <input type="text" class="form-control" id="username" placeholder="Enter username">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label"> Email Address </label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter email">
+                        </div>
+
+                        <div >
+                            <label for="password" class="form-label"> Password </label>
+                            <input type="text" class="form-control" id="password" placeholder="Enter password">
+                        </div>
+                        <div class="pt-2">
+                        <input type="checkbox" id="agree1">
+                        <label for="agree1"> I agree to the <a href="Terms_Agreements.html"> Terms and Agreements </a></label><br>
+                        <input type="checkbox" id="agree2">
+                        <label for="agree2"> I agree to the <a href="Privacy_Policy.html">Privacy Policy </a></label><br>
+                        <p class="text-end pt-5" style="font-size: 15px;">Already have an account? <a href="myModal1" data-bs-toggle="modal" data-bs-target="#myModal1" data-bs-dismiss="modal"> Log in </a></p>
+                        </div>
+
+                    </form>
+                </div>
+ 
+                <div class="modal-footer justify-content-center p-4">
+                    <button type="button" class="btn btn-lg" data-bs-dismiss="modal" style="background-color: rgb(226, 158, 226);"> Confirm </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="myModal1">
+        <div class="modal-dialog modal-md modal-dialogue-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title"> Login </h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+ 
+            
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="email" class="form-label"> Email Address </label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter email">
+                        </div>
+
+                        <div >
+                            <label for="password" class="form-label"> Password </label>
+                            <input type="text" class="form-control" id="password" placeholder="Enter password">
+                        </div>
+                        <div class="pt-2">
+                        <input type="checkbox" id="agree1">
+                        <label for="agree1"> I agree to the <a href="Terms_Agreements.html"> Terms and Agreements </a></label><br>
+                        <input type="checkbox" id="agree2">
+                        <label for="agree2"> I agree to the <a href="Privacy_Policy.html">Privacy Policy </a></label><br>
+                        <p class="text-end pt-5" style="font-size: 15px;"> <a href="$"> Forgot Password? </a></p>
+                        </div>
+
+                    </form>
+                </div>
+ 
+                <div class="modal-footer justify-content-center p-4">
+                    <button type="button" class="btn btn-lg" data-bs-dismiss="modal" style="background-color: rgb(226, 158, 226);"> Confirm </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+<section class=" text-white text-center d-flex align-items-center" style="height: 300px; background-color: rgb(130, 73, 134);">
+  <div class="container">
+    
+    <h1 class="display-4 fw-bold">Welcome to Kalaw!</h1>
+    
+    <p class="fw-semibold mt-3">
+      Kalaw is a charming hill station in northern Shan State, known for its cool climate, scenic landscapes, and ethnic diversity.
+    </p>
+    
+    <p class="mt-3">
+      Sitting an elevation of around 1,300 meters (4,265 feet), Kalaw offers a refreshing escape from the heat of lower regions and is a popular base for trekking adventures to nearby villages and Inle Lake.
+    </p>
+    
+    
+  </div>
+</section>
+
+<div class="container py-5 text-center"> <h1 class="fw-bold pb-3"> Topics </h1> 
+
+    <div class="mb-4">
+      <a href="#locations" class="btn btn-dark me-2">
+        Locations
+      </a>
+
+      <a href="#activities" class="btn btn-outline-dark me-2">
+        Activities
+      </a>
+
+      <a href="#accommodation" class="btn btn-outline-dark me-2">
+        Accommodation
+      </a>
+
+      <a href="#traveladvice" class="btn btn-outline-dark">
+        Travel Advice
+      </a>
+    </div>
+
+<div class="container py-5">
+  <div class="row align-items-center">
+
+    <div class="col-md-6">
+      <img src="https://i.pinimg.com/1200x/47/1d/1a/471d1af17e2ce4812f8331cdec541623.jpg" class="img-fluid rounded" height="400px">
+    </div>
+
+    <div class="col-md-6" id="locations">
+      <h2> Shwe Oo Min Pagoda  </h2>
+      <p>
+        A beautiful hilltop pagoda offering panoramic views of Kalaw town and surrounding hills. It’s a peaceful spot to enjoy sunset or explore local Buddhist practices.
+      </p>
+
+      <div class="container mt-3 text-center">
+        <h2 class="pb-3"> Experience Rating </h2>
+        <div class="row">
+            <div class="col-md-4">
+                <h5 class="text-start"> <strong> Enjoyment </strong></h5>
+                 <div class="progress" style="height: 25px;"> 
+                    <div class="progress-bar bg-danger progress-bar-striped progress-bar-animated " style="width: 90%;"> 90% </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="text-start"> <strong> Environment </strong></h5>
+                 <div class="progress" style="height: 25px;"> 
+                    <div class="progress-bar bg-success progress-bar-striped progress-bar-animated " style="width: 75%;"> 75% </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="text-start"> <strong> Convenience </strong></h5>
+                 <div class="progress" style="height: 25px;"> 
+                    <div class="progress-bar bg-warning progress-bar-striped progress-bar-animated " style="width: 75%;"> 75% </div>
+                </div>
+            </div>
+        </div>
+
+        <h5 class="text-center pt-5"> "I love how peaceful this place is"</h5>
+
+      
+       
+       
+    </div>
+    </div>
+
+
+
+  </div>
+</div>
+
+<div class="container py-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <h2> Kalaw Market  </h2>
+      <p>
+       The town’s main market is vibrant and colorful, ideal for buying fresh produce, spices, and local snacks, exploring textiles and handmade crafts, and experiencing everyday life in a Shan town </p>
+      <div class="container mt-3 text-center">
+        <h2 class="pb-3"> Experience Rating </h2>
+        <div class="row">
+            <div class="col-md-4">
+                <h5 class="text-start"> <strong> Enjoyment </strong></h5>
+                 <div class="progress" style="height: 25px;"> 
+                    <div class="progress-bar bg-danger progress-bar-striped progress-bar-animated " style="width: 80%;"> 80% </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="text-start"> <strong> Environment </strong></h5>
+                 <div class="progress" style="height: 25px;"> 
+                    <div class="progress-bar bg-success progress-bar-striped progress-bar-animated " style="width: 75%;"> 75% </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="text-start"> <strong> Convenience </strong></h5>
+                 <div class="progress" style="height: 25px;"> 
+                    <div class="progress-bar bg-warning progress-bar-striped progress-bar-animated " style="width: 95%;"> 95% </div>
+                </div>
+            </div>
+        </div>
+
+        <h5 class="text-center pt-5"> "I love buying the local snacks at this market, especially the Sticky Rice"</h5>
+
+      
+       
+       
+    </div>
+    </div>
+
+    <div class="col-md-6">
+      <img src="https://i.pinimg.com/1200x/28/89/9d/28899d8cf955ba850d3e86205e85593e.jpg" class="img-fluid rounded w-100" height="400px">
+    </div>
+
+  </div>
+
+  
+</div>
+
+<div class="container py-5">
+  <div class="row align-items-center">
+
+    <div class="col-md-6">
+      <img src="https://i.pinimg.com/736x/ee/01/8b/ee018b4a28f6f46cfcb9a968179ec983.jpg" class="img-fluid rounded w-100">
+    </div>
+
+    <div class="col-md-6">
+      <h2> Kalaw Train Station  </h2>
+      <p>
+        Kalaw Train Station is the historic railway station serving the hill town of Kalaw. It sits on the scenic line that connects Yangon to Pyin Oo Lwin and further to northern Shan State, including the famous stretch toward Nawnghkio and Aungban. The station retains much of its colonial-era charm, reflecting Kalaw’s history as a British hill station.
+      </p>
+      <div class="container mt-3 text-center">
+        <h2 class="pb-3"> Experience Rating </h2>
+        <div class="row">
+            <div class="col-md-4">
+                <h5 class="text-start"> <strong> Enjoyment </strong></h5>
+                 <div class="progress" style="height: 25px;"> 
+                    <div class="progress-bar bg-danger progress-bar-striped progress-bar-animated " style="width: 100%;"> 100% </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="text-start"> <strong> Environment </strong></h5>
+                 <div class="progress" style="height: 25px;"> 
+                    <div class="progress-bar bg-success progress-bar-striped progress-bar-animated " style="width: 75%;"> 75% </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="text-start"> <strong> Convenience </strong></h5>
+                 <div class="progress" style="height: 25px;"> 
+                    <div class="progress-bar bg-warning progress-bar-striped progress-bar-animated " style="width: 85%;"> 85% </div>
+                </div>
+            </div>
+        </div>
+
+        <h5 class="text-center pt-5"> "I really wanna ride this train in the future if I visit again which I know I will"</h5>
+
+    </div>
+
+  </div>
+</div>
+
+
+</div>
+</div>
+
+<section class="py-5" id="activities" style="background-color: #ecdcef;">
+  <h2 class="text-center pb-5"> Activities to Do </h2>
+    <div class="container">
+        <div class="row justify-content-center align-items-center align-items-stretch">
+
+            <div class="col-md-5">
+                <div class="card h-100 text-center">
+                    <img src="https://i.pinimg.com/1200x/c1/00/bd/c100bdaf9ed5c5ec4d2915a558500209.jpg" height="350px" class="rounded">
+                    <div class="card-body">
+                    <h4> Go Trekking   </h4>
+                    <p> Kalaw is a trekker’s paradise, with trails leading through forests, hills, and ethnic villages. Popular trekking routes include the Kalaw to Inle Trek and Short day Hikes. </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-5">
+                <div class="card h-100 text-center">
+                    <img src="https://i.pinimg.com/1200x/17/09/69/17096981624035d3a259e3e9b05dd46d.jpg" height="350px" class="rounded">
+                    <div class="card-body">
+                    <h4> Going for a photoshoot </h4>
+                    <p> Kalaw is surrounded by cool pine forests, perfect for walking or photography. </p>
+                    
+                </div>
+                </div>
+            </div>
+
+            
+
+            <div class="col-md-5 pt-5">
+                <div class="card h-100 text-center">
+                    <img src="https://i.pinimg.com/736x/69/a3/31/69a3310e224be65c4a8f607f87b12638.jpg" height="350px" class="rounded">
+                    <div class="card-body">
+                    <h4> Visit Local Villages </h4>
+                    <p> Nearby villages allow visitors to see traditional Shan, Pa-O, and Danu lifestyles while learning about farming, weaving, and local crafts and enjoying cultural interactions and local cuisine. </p>
+                </div>
+                </div>
+            </div>
+
+            
+            </div>
+            </div>
+            
+
+        
+   
+    
+</section>
+
+<section>
+<div class="container py-5">
+
+  <h2 class="text-center mb-4" id="accommodation"> Accommodations </h2>
+
+  <div class="row g-4 pt-3">
+
+    <div class="col-md-4">
+      <div class="card text-center h-100">
+        <img src="https://pix8.agoda.net/hotelImages/564997/0/da60dfd81850ef067b8361faf10b32f4.jpeg?ce=0&s=450x450" class="card-img-top">
+        <div class="card-body">
+          <h5> Aye Thar Yar Golf Resort</h5>
+          <p> ★★★☆☆ (22) </p>
+          <button type="btn" class="btn btn-outline-dark"> More </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card text-center h-100">
+        <img src="https://pix8.agoda.net/hotelImages/2803948/-1/1842085b7910878dbda5c16e4defc04b.jpg?ca=9&ce=1&s=450x450" class="card-img-top">
+        <div class="card-body">
+          <h5> Mountain Star Hotel </h5>
+          <p> ★★★★☆ (17) </p>
+          <button type="btn" class="btn btn-outline-dark"> More </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card text-center h-100">
+        <img src="https://pix8.agoda.net/hotelImages/126/1265117/1265117_16070517390044428213.jpg?ca=6&ce=1&s=1024x" class="card-img-top">
+        <div class="card-body">
+          <h5> UCT Taunggyi Hotel</h5>
+          <p> ★★★☆☆ (21)</p>
+          <button type="btn" class="btn btn-outline-dark"> More </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-4 pt-5">
+
+    <div class="col-md-4">
+      <div class="card text-center h-100">
+        <img src="https://pix8.agoda.net/hotelImages/110/1109996/1109996_17012314480050488155.jpg?ca=6&ce=1&s=450x450" class="card-img-top">
+        <div class="card-body">
+          <h5> Royal Taunggyi Hotel </h5>
+          <p> ★★★☆☆ (31)</p>
+          <button type="btn" class="btn btn-outline-dark"> More </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card text-center h-100">
+        <img src="https://pix8.agoda.net/hotelImages/1061026/-1/22f9c2309978c7e83332e5e42ac72d5b.jpg?ca=0&ce=1&s=450x450" class="card-img-top">
+        <div class="card-body">
+          <h5> Aythaya Monte diVino Lodge </h5>
+          <p> ★★★☆☆ (21)</p>
+          <button type="btn" class="btn btn-outline-dark"> More </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card text-center h-100">
+        <img src="https://pix8.agoda.net/hotelImages/495/4959693/4959693_18053115100065961879.jpg?ca=0&ce=1&s=450x450" class="card-img-top" style="height: 270px;">
+        <div class="card-body">
+          <h5> Hotel Grace </h5>
+          <p> ★★★☆☆ (9)</p>
+          <button type="btn" class="btn btn-outline-dark"> More </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="text-center">
+  <button type="btn" class="btn btn-dark mt-5 w-50 "> Show More </button>
+    </div>
+</div>
+</section>
+
+
+
+
+
+
+
+<section id="traveladvice" style="background-color: #ecdcef;" class="pt-5">
+  <h1 class="text-center"> Travel Advice </h1>
+  <div class="container py-5">
+    <div class="row">
+      <div class="col-md-6">
+        
+      <div class="card text-center h-100">
+        <img src="https://i.pinimg.com/1200x/c8/d1/00/c8d100dc76c27cc9cd1686550c4f8e87.jpg" class="card-img-top" height="500px">
+        <div class="card-body">
+          <h3> Cultural Experiences </h3>
+          <p> Kalaw is home to Shan, Danu, and Pa-O communities, each with unique customs and crafts. Travelers can visit workshops to see weaving, wood carving, and silverwork, or stay in local homestays for an authentic cultural experience. Always ask permission before photographing people, and be respectful of local traditions, especially in villages. </p>
+          <button type="btn" class="btn w-100 btn-outline-dark"> More </button>
+        </div>
+      </div>
+    
+      </div>
+
+       <div class="col-md-6">
+        
+      <div class="card text-center h-100">
+        <img src="https://i.pinimg.com/1200x/99/44/ff/9944ffa87e58e3b477b1099857699b85.jpg" class="card-img-top" height="500px">
+        <div class="card-body">
+          <h3> Getting around Kalaw </h3>
+          <p> Kalaw is a small hill town, so most attractions are within walking distance, but you can also rent a bicycle or motorbike to explore nearby villages and hills. Roads are generally paved in town but can get muddy on trails, so wear appropriate footwear. For longer trips, like treks to Inle Lake, consider hiring a local guide or joining a trekking group. </p>
+          <button type="btn" class="btn w-100 btn-outline-dark"> More </button>
+        </div>
+      </div>
+    
+      </div>
+    </div>
+  </div>
+  </div>
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="bg-dark text-light pt-4 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-3 mb-3 mt-5">
+        <a href="Privacy_Policy.html" style="text-decoration: none; color: white;"> <h5>Privacy Policy</h5> </a>
+      </div>
+
+      <div class="col-md-3 mb-3 mt-5">
+        <a href="Terms_Agreements.html" style="text-decoration: none; color: white;"><h5>Terms and Agreement</h5> </a>
+      </div>
+
+      <div class="col-md-3 mb-3">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="Travel-Website.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="Cuisines.html" class="text-light text-decoration-none"> Cuisines </a></li>
+          <li><a href="Culture.html" class="text-light text-decoration-none"> Culture & Traditions </a></li>
+
+        </ul>
+      </div>
+
+      <div class="col-md-3 mb-3">
+        <h5> Contact Us </h5>
+        <img src="../Books/Image/Facebook.png" height="50px" width="50px" alt="Facebook">
+        <img src="../Books/Image/Twitter.png" height="50px" width="50px" alt="Twitter/X">
+        <img src="../Books/Image/Viber.png" height="50px" width="50px" alt="Viber">
+    </div>
+
+    <hr class="border-light">
+
+    <div class="text-center">
+      <small>© EDUSN.WE'ER (2026). All Rights Reserved </small>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
